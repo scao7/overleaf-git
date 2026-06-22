@@ -1,0 +1,31 @@
+{
+  "name": "overleaf-git",
+  "version": "1.0.0",
+  "description": "AI-agent skill (Claude Code & Codex) to read/write your Overleaf paper via Overleaf's direct Git bridge — push lands instantly, no browser, no MCP.",
+  "bin": {
+    "overleaf-git": "bin/cli.js"
+  },
+  "files": [
+    "SKILL.md",
+    "AGENTS.md",
+    "scripts/",
+    "bin/"
+  ],
+  "keywords": [
+    "overleaf",
+    "latex",
+    "claude-code",
+    "codex",
+    "agent-skill",
+    "mcp",
+    "git",
+    "paper"
+  ],
+  "license": "MIT",
+  "author": "scao",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scao7/overleaf-git.git"
+  },
+  "homepage": "https://github.com/scao7/overleaf-git#readme"
+}
